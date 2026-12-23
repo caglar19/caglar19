@@ -32,6 +32,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/stats-dark.svg"><img src="assets/tr/stats-light.svg" alt="İstatistik" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/caglar19/caglar19/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/caglar19/caglar19/output/github-snake.svg" alt="Katkı grafiği yılanı" width="100%"></picture>
+
 
 <p align="center"><sub>// generate.mjs + GitHub Actions ile otomatik güncellenir · üretildi 2026-12-23</sub></p>

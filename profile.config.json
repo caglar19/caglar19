@@ -374,5 +374,6 @@
   "education": {
     "tr": "Fırat Üniversitesi · Yazılım Mühendisliği · 2013 – 2019",
     "en": "Fırat University · Software Engineering · 2013 – 2019"
-  }
+  },
+  "snake": false
 }

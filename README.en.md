@@ -32,6 +32,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stats-dark.svg"><img src="assets/en/stats-light.svg" alt="Stats" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/caglar19/caglar19/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/caglar19/caglar19/output/github-snake.svg" alt="Contribution graph snake" width="100%"></picture>
+
 
 <p align="center"><sub>// updated automatically by generate.mjs + GitHub Actions · generated 2026-12-23</sub></p>
