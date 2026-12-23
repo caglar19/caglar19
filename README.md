@@ -26,12 +26,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-tools-dark.svg"><img src="assets/tr/region-tools-light.svg" alt="Araç zinciri" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/toolchain-dark.svg"><img src="assets/tr/toolchain-light.svg" alt="Araç zinciri: C#, T-SQL, TypeScript, JavaScript, .NET 9, ASP.NET Core, EF Core, Dapper, MediatR, ABP Framework, FluentValidation, Autofac, Hangfire, Quartz, OData, Clean Architecture, DDD, CQRS, Microservices, SAP Business One, IFS ERP, SQL Server, MySQL, MongoDB, Redis, RabbitMQ, gRPC, SOAP/WCF, Angular, AngularJS, NUnit, Moq, FluentAssertions, Git, GitHub Actions, Jenkins, Jira, Serilog, Graylog, Swagger" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/toolchain-dark.svg"><img src="assets/tr/toolchain-light.svg" alt="Araç zinciri: C#, T-SQL, TypeScript, JavaScript, .NET 9, ASP.NET Core, EF Core, Dapper, MediatR, FluentValidation, ABP, Autofac, Hangfire, Quartz, OData, Clean Architecture, DDD, CQRS, Microservices, SAP Business One, IFS ERP, SQL Server, MySQL, MongoDB, Redis, RabbitMQ, gRPC, SOAP/WCF, React, Next.js, Angular, AngularJS, Tailwind CSS, TanStack Query, Zustand, NUnit, Moq, FluentAssertions, Git, GitHub Actions, Jenkins, Jira, Serilog, Graylog, Swagger" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-stats-dark.svg"><img src="assets/tr/region-stats-light.svg" alt="İstatistik" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/stats-dark.svg"><img src="assets/tr/stats-light.svg" alt="İstatistik" width="100%"></picture>
 
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" alt="Katkı grafiği yılanı" width="100%"></picture>
 
 <p align="center"><sub>// generate.mjs + GitHub Actions ile otomatik güncellenir · üretildi 2026-12-23</sub></p>

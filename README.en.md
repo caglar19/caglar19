@@ -26,12 +26,12 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-tools-dark.svg"><img src="assets/en/region-tools-light.svg" alt="Toolchain" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/toolchain-dark.svg"><img src="assets/en/toolchain-light.svg" alt="Toolchain: C#, T-SQL, TypeScript, JavaScript, .NET 9, ASP.NET Core, EF Core, Dapper, MediatR, ABP Framework, FluentValidation, Autofac, Hangfire, Quartz, OData, Clean Architecture, DDD, CQRS, Microservices, SAP Business One, IFS ERP, SQL Server, MySQL, MongoDB, Redis, RabbitMQ, gRPC, SOAP/WCF, Angular, AngularJS, NUnit, Moq, FluentAssertions, Git, GitHub Actions, Jenkins, Jira, Serilog, Graylog, Swagger" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/toolchain-dark.svg"><img src="assets/en/toolchain-light.svg" alt="Toolchain: C#, T-SQL, TypeScript, JavaScript, .NET 9, ASP.NET Core, EF Core, Dapper, MediatR, FluentValidation, ABP, Autofac, Hangfire, Quartz, OData, Clean Architecture, DDD, CQRS, Microservices, SAP Business One, IFS ERP, SQL Server, MySQL, MongoDB, Redis, RabbitMQ, gRPC, SOAP/WCF, React, Next.js, Angular, AngularJS, Tailwind CSS, TanStack Query, Zustand, NUnit, Moq, FluentAssertions, Git, GitHub Actions, Jenkins, Jira, Serilog, Graylog, Swagger" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-stats-dark.svg"><img src="assets/en/region-stats-light.svg" alt="Stats" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stats-dark.svg"><img src="assets/en/stats-light.svg" alt="Stats" width="100%"></picture>
 
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" alt="Contribution graph snake" width="100%"></picture>
 
 <p align="center"><sub>// updated automatically by generate.mjs + GitHub Actions · generated 2026-12-23</sub></p>

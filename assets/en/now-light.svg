@@ -9,7 +9,7 @@
 <rect x="0.5" y="0.5" width="899" height="171" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <path d="M0.5 34V12a11.5 11.5 0 0 1 11.5-11.5H888a11.5 11.5 0 0 1 11.5 11.5V34z" fill="#eaeef2"/>
 <line x1="0" y1="34" x2="900" y2="34" stroke="#d0d7de"/>
-<circle cx="18" cy="17" r="4.5" fill="#a0a9b4"/><circle cx="34" cy="17" r="4.5" fill="#a0a9b4"/><circle cx="50" cy="17" r="4.5" fill="#0a7f5a"/>
+<circle cx="18" cy="17" r="5" fill="#ff5f57"/><circle cx="35" cy="17" r="5" fill="#febc2e"/><circle cx="52" cy="17" r="5" fill="#28c840"/>
 <text x="70" y="21" class="mono" font-size="11.5" letter-spacing=".5" fill="#59636e">TERMINAL · now</text><text x="24" y="62" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">❯</tspan><tspan fill="#1f2328"> git log --oneline </tspan><tspan fill="#9a6700">--focus</tspan></text>
 <text x="40" y="92" class="mono" font-size="12.5" fill="#9a6700">01</text><text x="70" y="92" class="sans" font-size="14" fill="#1f2328">Backend of a public-sector grant and support management system</text>
 <text x="40" y="122" class="mono" font-size="12.5" fill="#9a6700">02</text><text x="70" y="122" class="sans" font-size="14" fill="#1f2328">Reporting and export pipelines: XLSX, DOCX, PDF</text>

@@ -44,7 +44,7 @@
       "public sealed class Developer : ISoftwareEngineer",
       "{",
       "    string Role => \"Software Engineer\";",
-      "    string[] Stack => [\"C#\", \".NET\", \"SQL\", \"Angular\"];",
+      "    string[] Stack => [\"C#\", \".NET\", \"SQL\", \"React\"];",
       "    string[] Focus => [\"ERP\", \"CQRS\", \"entegrasyon\"];",
       "",
       "    public async Task ShipAsync(Feature feature)",
@@ -62,7 +62,7 @@
       "public sealed class Developer : ISoftwareEngineer",
       "{",
       "    string Role => \"Software Engineer\";",
-      "    string[] Stack => [\"C#\", \".NET\", \"SQL\", \"Angular\"];",
+      "    string[] Stack => [\"C#\", \".NET\", \"SQL\", \"React\"];",
       "    string[] Focus => [\"ERP\", \"CQRS\", \"integration\"];",
       "",
       "    public async Task ShipAsync(Feature feature)",
@@ -128,8 +128,8 @@
         "EF Core",
         "Dapper",
         "MediatR",
-        "ABP Framework",
         "FluentValidation",
+        "ABP",
         "Autofac",
         "Hangfire",
         "Quartz",
@@ -177,8 +177,13 @@
       "tr": "Frontend",
       "en": "Frontend",
       "items": [
+        "React",
+        "Next.js",
         "Angular",
-        "AngularJS"
+        "AngularJS",
+        "Tailwind CSS",
+        "TanStack Query",
+        "Zustand"
       ]
     },
     {
@@ -221,8 +226,8 @@
         "en": "Istanbul"
       },
       "summary": {
-        "tr": "Bakanlık için geliştirilen Kırsal Kalkınma Hibe Yönetim Sistemi'nin (KKYP) backend'i: başvuru, çok aşamalı değerlendirme, bütçe dağıtım algoritması, sözleşme, hakediş ve ödeme; kamu servis entegrasyonları ve raporlama.",
-        "en": "Backend of the Rural Development Grant Management System (KKYP) built for the Ministry: applications, multi-stage evaluation, budget allocation algorithm, contracts and payments; public-service integrations and reporting."
+        "tr": "Bakanlık için geliştirilen Kırsal Kalkınma Hibe Yönetim Sistemi'nin (KKYP) backend'i: başvuru, çok aşamalı değerlendirme, bütçe dağıtım algoritması, sözleşme, hakediş ve ödeme; kamu servis entegrasyonları, raporlama ve Next.js/React arayüzüne katkı.",
+        "en": "Backend of the Rural Development Grant Management System (KKYP) built for the Ministry: applications, multi-stage evaluation, budget allocation algorithm, contracts and payments; public-service integrations, reporting and contributions to the Next.js/React front end."
       },
       "tech": [
         ".NET 9",
@@ -232,7 +237,10 @@
         "SQL Server",
         "Hangfire",
         "Redis",
-        "SOAP/WCF"
+        "SOAP/WCF",
+        "Next.js",
+        "React",
+        "TypeScript"
       ]
     },
     {
@@ -375,5 +383,31 @@
     "tr": "Fırat Üniversitesi · Yazılım Mühendisliği · 2013 – 2019",
     "en": "Fırat University · Software Engineering · 2013 – 2019"
   },
-  "snake": false
+  "snake": true,
+  "icons": {
+    "C#": "csharp",
+    "T-SQL": "azuresqldatabase",
+    "TypeScript": "typescript",
+    "JavaScript": "javascript",
+    ".NET 9": "dot-net",
+    "ASP.NET Core": "dotnetcore",
+    "EF Core": "entityframeworkcore",
+    "SAP Business One": "sap",
+    "SQL Server": "microsoftsqlserver",
+    "MySQL": "mysql",
+    "MongoDB": "mongodb",
+    "Redis": "redis",
+    "RabbitMQ": "rabbitmq",
+    "Angular": "angular",
+    "AngularJS": "angularjs",
+    "Git": "git",
+    "GitHub Actions": "githubactions",
+    "Jenkins": "jenkins",
+    "Jira": "jira",
+    "Graylog": "graylog",
+    "Swagger": "swagger",
+    "React": "react",
+    "Next.js": "nextjs",
+    "Tailwind CSS": "tailwindcss"
+  }
 }

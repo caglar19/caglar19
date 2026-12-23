@@ -2,6 +2,8 @@
 // Kullanım: node generate.mjs            (GITHUB_TOKEN varsa katkı sayısı da eklenir)
 //           node generate.mjs --offline  (API'ye gitmeden yalnız config ile üretir)
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
+import { existsSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 const cfg = JSON.parse(await readFile(new URL('./profile.config.json', import.meta.url), 'utf8'));
 const OFFLINE = process.argv.includes('--offline');
@@ -11,11 +13,13 @@ const W = 900;
 const THEMES = {
   dark: {
     card: '#0f1319', bar: '#0a0d12', stroke: '#222a35', text: '#dbe1ea', muted: '#8b96a6', dim: '#5b6675',
-    faint: '#465060', accent: '#4fd1a5', kw: '#c792ea', str: '#e6c07b', comment: '#667284', ok: '#4fd1a5', chip: '#141a22',
+    faint: '#465060', accent: '#4fd1a5', kw: '#c792ea', str: '#e6c07b', comment: '#667284', ok: '#4fd1a5', chip: '#141a22', tile: '#eef1f5', monoTile: '#161c25', snake: '#c792ea',
+    cal: ['#1a212b', '#0e4429', '#006d32', '#26a641', '#39d353'],
   },
   light: {
     card: '#f6f8fa', bar: '#eaeef2', stroke: '#d0d7de', text: '#1f2328', muted: '#59636e', dim: '#818b98',
-    faint: '#a0a9b4', accent: '#0a7f5a', kw: '#8250df', str: '#9a6700', comment: '#6e7781', ok: '#0a7f5a', chip: '#ffffff',
+    faint: '#a0a9b4', accent: '#0a7f5a', kw: '#8250df', str: '#9a6700', comment: '#6e7781', ok: '#0a7f5a', chip: '#ffffff', tile: '#ffffff', monoTile: '#24292f', snake: '#8250df',
+    cal: ['#ebedf0', '#9be9a8', '#40c463', '#30a14e', '#216e39'],
   },
 };
 const LANG_COLORS = { 'C#': '#178600', JavaScript: '#f1e05a', TypeScript: '#3178c6', HTML: '#e34c26', CSS: '#663399', SCSS: '#c6538c', Go: '#00ADD8', Rust: '#dea584', Java: '#b07219', Python: '#3572A5', 'T-SQL': '#e38c00', TSQL: '#e38c00', Shell: '#89e051' };
@@ -85,7 +89,7 @@ function windowFrame(c, x, y, w, h, barH, title) {
   return `<rect x="${x + 0.5}" y="${y + 0.5}" width="${w - 1}" height="${h - 1}" rx="${r}" fill="${c.card}" stroke="${c.stroke}"/>
 <path d="M${x + 0.5} ${y + barH}V${y + r}a${r - 0.5} ${r - 0.5} 0 0 1 ${r - 0.5}-${r - 0.5}H${x + w - r}a${r - 0.5} ${r - 0.5} 0 0 1 ${r - 0.5} ${r - 0.5}V${y + barH}z" fill="${c.bar}"/>
 <line x1="${x}" y1="${y + barH}" x2="${x + w}" y2="${y + barH}" stroke="${c.stroke}"/>
-<circle cx="${x + 18}" cy="${y + barH / 2}" r="4.5" fill="${c.faint}"/><circle cx="${x + 34}" cy="${y + barH / 2}" r="4.5" fill="${c.faint}"/><circle cx="${x + 50}" cy="${y + barH / 2}" r="4.5" fill="${c.accent}"/>
+<circle cx="${x + 18}" cy="${y + barH / 2}" r="5" fill="#ff5f57"/><circle cx="${x + 35}" cy="${y + barH / 2}" r="5" fill="#febc2e"/><circle cx="${x + 52}" cy="${y + barH / 2}" r="5" fill="#28c840"/>
 ${title ? `<text x="${x + 70}" y="${y + barH / 2 + 4}" class="mono" font-size="11.5" letter-spacing=".5" fill="${c.muted}">${esc(title)}</text>` : ''}`;
 }
 
@@ -250,23 +254,94 @@ function card(c, lang, p) {
   return svg(w, h, b);
 }
 
-function toolchain(c, lang) {
-  const labelW = 110;
-  let y = 34 + 20, b = '';
-  for (const g of cfg.toolchain) {
-    b += `<text x="24" y="${y + 18}" class="mono" font-size="12" fill="${c.kw}">${esc(g[lang])}</text>`;
-    let x = 24 + labelW;
-    for (const item of g.items) {
-      const w = r1(monoW(item, 12) + 24);
-      if (x + w > W - 24) { x = 24 + labelW; y += 36; }
-      b += `<rect x="${x}" y="${y}" width="${w}" height="28" rx="7" fill="${c.chip}" stroke="${c.stroke}"/><text x="${r1(x + 12)}" y="${y + 18.5}" class="mono" font-size="12" fill="${c.text}">${esc(item)}</text>`;
-      x = r1(x + w + 8);
+// icons/<ad>.svg dosyasını gömülü görsel olarak döndürür (yoksa null)
+const ICON_TINT = { sap: '#0FAAFF', graylog: '#FF3633' };
+const iconCache = new Map();
+function iconData(slug) {
+  if (!slug) return null;
+  if (!iconCache.has(slug)) {
+    const p = fileURLToPath(new URL(`./icons/${slug}.svg`, import.meta.url));
+    let data = null;
+    if (existsSync(p)) {
+      let raw = readFileSync(p, 'utf8');
+      if (ICON_TINT[slug]) raw = raw.replace('<svg ', `<svg fill="${ICON_TINT[slug]}" `);
+      data = 'data:image/svg+xml;base64,' + Buffer.from(raw).toString('base64');
     }
-    y += 40;
-    b += '\n';
+    iconCache.set(slug, data);
   }
-  const H = y + 8;
+  return iconCache.get(slug);
+}
+const MONO_COLORS = ['#4fd1a5', '#c792ea', '#e6c07b', '#6cb6ff', '#ff8f70', '#f47fb0'];
+
+function toolchain(c, lang) {
+  const perRow = 7, colX = 262, colW = 94, tile = 46;
+  let y = 34 + 22, b = '', mono = 0;
+  cfg.toolchain.forEach((g, gi) => {
+    if (gi > 0) {
+      b += `<line x1="24" y1="${y - 12}" x2="${W - 24}" y2="${y - 12}" stroke="${c.stroke}" stroke-dasharray="1 6" stroke-linecap="round" stroke-width="2"/>`;
+    }
+    b += `<text x="24" y="${y + 28}" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="${c.kw}">using</tspan><tspan fill="${c.accent}"> ${esc(g[lang])}</tspan><tspan fill="${c.text}">;</tspan></text>`;
+    g.items.forEach((item, i) => {
+      const col = i % perRow, row = Math.floor(i / perRow);
+      const x = colX + col * colW, ty = y + row * 84;
+      const data = iconData((cfg.icons || {})[item]);
+      if (data) {
+        b += `<rect x="${x}" y="${ty}" width="${tile}" height="${tile}" rx="10" fill="${c.tile}" stroke="${c.stroke}"/><image x="${x + 8}" y="${ty + 8}" width="30" height="30" href="${data}"/>`;
+      } else {
+        const color = MONO_COLORS[mono++ % MONO_COLORS.length];
+        const firstWord = item.split(/[ \/]/)[0];
+        const letters = /^[A-Z]{2,4}$/.test(firstWord) ? firstWord : (item.match(/[A-Z0-9#.]/g) || [item[0]]).join('').replace(/^\./, '').slice(0, 4) || item.slice(0, 2);
+        b += `<rect x="${x}" y="${ty}" width="${tile}" height="${tile}" rx="10" fill="${c.monoTile}"/><rect x="${x}" y="${ty + tile - 4}" width="${tile}" height="4" rx="2" fill="${color}"/><text x="${x + tile / 2}" y="${ty + 28}" text-anchor="middle" class="mono" font-size="${letters.length > 3 ? 11 : letters.length > 2 ? 12.5 : 15}" font-weight="700" fill="${color}">${esc(letters)}</text>`;
+      }
+      b += `<text x="${x + tile / 2}" y="${ty + tile + 18}" text-anchor="middle" class="mono" font-size="10.5" fill="${c.muted}">${esc(item)}</text>`;
+    });
+    y += Math.ceil(g.items.length / perRow) * 84 + 14;
+    b += '\n';
+  });
+  const H = y - 4;
   return svg(W, H, windowFrame(c, 0, 0, W, H, 34, 'Stack.json') + b);
+}
+
+// Katkı takvimi üzerinde dolaşan yılan (SMIL animasyonu; Actions gerekmez)
+function snake(c, cal) {
+  const pitch = 16, cell = 12, ox = 26, oy = 20;
+  const cols = Math.max(...cal.map((d) => d.col)) + 1;
+  const H = oy + 7 * pitch + 46;
+  const order = [];
+  for (let col = 0; col < cols; col++) {
+    const rows = [0, 1, 2, 3, 4, 5, 6];
+    for (const row of col % 2 ? rows.reverse() : rows) order.push({ col, row });
+  }
+  const level = new Map(cal.map((d) => [`${d.col}-${d.row}`, d.level]));
+  const N = order.length, dur = Math.round(N * 0.16), run = 0.92;
+  const cx = (o) => ox + o.col * pitch + cell / 2, cy = (o) => oy + o.row * pitch + cell / 2;
+  let b = '';
+  const eaten = [0, 0, 0, 0, 0];
+  order.forEach((o, i) => {
+    const key = `${o.col}-${o.row}`;
+    if (!level.has(key)) return;
+    const lv = level.get(key), x = ox + o.col * pitch, y = oy + o.row * pitch;
+    if (lv === 0) { b += `<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${c.cal[0]}"/>`; return; }
+    eaten[lv]++;
+    const t = ((i / (N - 1)) * run).toFixed(4);
+    b += `<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${c.cal[lv]}"><animate attributeName="fill" dur="${dur}s" repeatCount="indefinite" calcMode="discrete" values="${c.cal[lv]};${c.cal[0]};${c.cal[0]}" keyTimes="0;${t};1"/></rect>`;
+  });
+  const path = order.map((o, i) => `${i ? 'L' : 'M'}${cx(o)} ${cy(o)}`).join('');
+  const step = (dur * run) / (N - 1);
+  [0, 1, 2, 3].forEach((k) => {
+    const size = 14 - k * 2;
+    b += `<rect x="${-size / 2}" y="${-size / 2}" width="${size}" height="${size}" rx="${4 - k * 0.5}" fill="${c.snake}" opacity="${1 - k * 0.12}"><animateMotion dur="${dur}s" begin="${(-(3 - k) * step).toFixed(3)}s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;${run};1" path="${path}"/></rect>`;
+  });
+  // ilerleme çubuğu: yenen hücreler seviyeye göre
+  const total = eaten.reduce((a, n) => a + n, 0) || 1, barW = W - 2 * ox, by = oy + 7 * pitch + 18;
+  let bx = ox, bar = '';
+  for (let lv = 1; lv <= 4; lv++) {
+    const w = (eaten[lv] / total) * barW;
+    bar += `<rect x="${r1(bx)}" y="${by}" width="${r1(w)}" height="10" fill="${c.cal[lv]}"/>`;
+    bx += w;
+  }
+  b += `<clipPath id="p"><rect x="${ox}" y="${by}" width="0" height="10" rx="3"><animate attributeName="width" dur="${dur}s" repeatCount="indefinite" values="0;${barW};${barW}" keyTimes="0;${run};1"/></rect></clipPath><rect x="${ox}" y="${by}" width="${barW}" height="10" rx="3" fill="${c.cal[0]}" opacity=".5"/><g clip-path="url(#p)">${bar}</g>`;
+  return svg(W, H, b);
 }
 
 function stats(c, lang, d) {
@@ -305,7 +380,7 @@ function ago(iso, lang) {
 }
 
 async function loadData() {
-  if (OFFLINE) return { repos: [], repoCount: null, stars: 0, contributions: null };
+  if (OFFLINE) return { repos: [], repoCount: null, stars: 0, contributions: null, calendar: [] };
   const all = await gh(`/users/${cfg.login}/repos?per_page=100&sort=pushed`);
   const own = all.filter((r) => !r.fork && !r.archived && !cfg.excludeRepos.includes(r.name));
   const repos = [];
@@ -317,7 +392,18 @@ async function loadData() {
       tech: Object.entries(langs).slice(0, 3).map(([name, n]) => ({ name, pct: r1((n / total) * 100) })),
     });
   }
-  let contributions = null;
+  let contributions = null, calendar = [];
+  try {
+    const html = await (await fetch(`https://github.com/users/${cfg.login}/contributions`, { headers: { 'User-Agent': 'Mozilla/5.0 profile-readme-generator', 'X-Requested-With': 'XMLHttpRequest' } })).text();
+    const days = [...html.matchAll(/<td[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d)"/g)].map((m) => ({ date: m[1], level: +m[2] })).sort((a, b) => a.date.localeCompare(b.date));
+    if (days.length) {
+      const first = new Date(days[0].date + 'T00:00:00Z');
+      const start = first.getTime() - first.getUTCDay() * 864e5;
+      calendar = days.map((d) => { const n = Math.round((new Date(d.date + 'T00:00:00Z') - start) / 864e5); return { ...d, col: Math.floor(n / 7), row: n % 7 }; });
+    }
+    const total = html.match(/([\d,.]+)\s+contributions?\s+in\s+the\s+last\s+year/);
+    if (total) contributions = +total[1].replace(/[,.]/g, '');
+  } catch (e) { console.warn('Katkı takvimi alınamadı:', e.message); }
   if (TOKEN) {
     try {
       const res = await fetch('https://api.github.com/graphql', {
@@ -328,7 +414,7 @@ async function loadData() {
       contributions = (await res.json()).data.user.contributionsCollection.contributionCalendar.totalContributions;
     } catch (e) { console.warn('Katkı sayısı alınamadı:', e.message); }
   }
-  return { repos, repoCount: own.length, stars: own.reduce((n, r) => n + r.stargazers_count, 0), contributions };
+  return { repos, repoCount: own.length, stars: own.reduce((n, r) => n + r.stargazers_count, 0), contributions, calendar };
 }
 
 // ---------- çıktı ----------
@@ -339,6 +425,8 @@ const put = (name, fn) => { for (const th of ['dark', 'light']) files.set(`asset
 const pic = (name, alt, attr) => `<picture><source media="(prefers-color-scheme: dark)" srcset="assets/${name}-dark.svg"><img src="assets/${name}-light.svg" alt="${esc(alt)}" ${attr}></picture>`;
 
 for (const link of cfg.links) put(`link-${link.id}`, (c) => linkButton(c, link));
+const hasSnake = cfg.snake && data.calendar.length > 0;
+if (hasSnake) put('snake', (c) => snake(c, data.calendar));
 
 for (const lang of ['tr', 'en']) {
   const t = T[lang];
@@ -398,7 +486,7 @@ ${pic(`${lang}/region-stats`, t.stats, 'width="100%"')}
 
 ${pic(`${lang}/stats`, t.stats, 'width="100%"')}
 
-${cfg.snake ? `<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${cfg.login}/${cfg.login}/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/${cfg.login}/${cfg.login}/output/github-snake.svg" alt="${t.snakeAlt}" width="100%"></picture>` : ""}
+${hasSnake ? pic('snake', t.snakeAlt, 'width="100%"') : ''}
 
 <p align="center"><sub>${t.footer(new Date().toISOString().slice(0, 10))}</sub></p>
 `;
