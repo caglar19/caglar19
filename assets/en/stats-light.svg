@@ -11,8 +11,8 @@
 <line x1="0" y1="34" x2="900" y2="34" stroke="#d0d7de"/>
 <circle cx="18" cy="17" r="5" fill="#ff5f57"/><circle cx="35" cy="17" r="5" fill="#febc2e"/><circle cx="52" cy="17" r="5" fill="#28c840"/>
 <text x="70" y="21" class="mono" font-size="11.5" letter-spacing=".5" fill="#59636e">OUTPUT · Build</text><text x="24" y="64" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">❯</tspan><tspan fill="#1f2328"> dotnet build </tspan><tspan fill="#9a6700">caglar19.csproj</tspan></text>
-<text x="40" y="92" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">✓</tspan><tspan fill="#1f2328">  1300 contributions · last 12 months</tspan></text>
-<text x="40" y="120" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">✓</tspan><tspan fill="#1f2328">  1 public repo</tspan></text>
+<text x="40" y="92" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">✓</tspan><tspan fill="#1f2328">  1302 contributions · last 12 months</tspan></text>
+<text x="40" y="120" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">✓</tspan><tspan fill="#1f2328">  0 public repos</tspan></text>
 <text x="40" y="148" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">✓</tspan><tspan fill="#1f2328">  45 technologies in the toolchain</tspan></text>
 <text x="40" y="176" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">✓</tspan><tspan fill="#1f2328">  on GitHub since 2021</tspan></text>
 <rect x="24" y="198" width="852" height="34" rx="8" fill="#0a7f5a" opacity=".13"/>

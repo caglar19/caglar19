@@ -22,12 +22,12 @@ const THEMES = {
     cal: ['#ebedf0', '#9be9a8', '#40c463', '#30a14e', '#216e39'],
   },
 };
-const LANG_COLORS = { 'C#': '#178600', JavaScript: '#f1e05a', TypeScript: '#3178c6', HTML: '#e34c26', CSS: '#663399', SCSS: '#c6538c', Go: '#00ADD8', Rust: '#dea584', Java: '#b07219', Python: '#3572A5', 'T-SQL': '#e38c00', TSQL: '#e38c00', Shell: '#89e051' };
+const LANG_COLORS = { 'C#': '#178600', JavaScript: '#f1e05a', TypeScript: '#3178c6', HTML: '#e34c26', CSS: '#663399', SCSS: '#c6538c', Go: '#00ADD8', Rust: '#dea584', Java: '#b07219', Python: '#3572A5', 'T-SQL': '#e38c00', TSQL: '#e38c00', Shell: '#89e051', 'Jupyter Notebook': '#DA5B0B', Svelte: '#ff3e00', 'C++': '#f34b7d' };
 
 const T = {
   tr: {
     switchLabel: 'Türkçe', switchTo: 'English →', switchAlt: 'Türkçe · Switch to English',
-    exp: 'Deneyim', expNote: '// iş geçmişi', now: 'Şu an', nowNote: '// üzerinde çalıştıklarım', projects: 'Projeler', projectsNote: '// açık ve kurumsal işler',
+    exp: 'Deneyim', expNote: '// iş geçmişi', now: 'Şu an', nowNote: '// üzerinde çalıştıklarım', projects: 'Projeler', projectsNote: '// kurumsal ve kişisel işler', radar: 'Açık kaynak radarı', radarNote: '// kullandığım ve takip ettiğim projeler',
     tools: 'Araç zinciri', toolsNote: '// çalıştığım teknolojiler', stats: 'İstatistik', statsNote: '// otomatik güncellenir',
     privateBadge: 'özel · kurumsal', updated: 'güncellendi', noDesc: 'Açıklama eklenmemiş.',
     contrib: (n) => `${n} katkı · son 12 ay`, repos: (n) => `${n} açık repo`, stars: (n) => `${n} yıldız`,
@@ -38,7 +38,7 @@ const T = {
   },
   en: {
     switchLabel: 'English', switchTo: 'Türkçe →', switchAlt: 'English · Türkçe sürüme geç',
-    exp: 'Experience', expNote: '// work history', now: 'Now', nowNote: '// what I am working on', projects: 'Projects', projectsNote: '// public and enterprise work',
+    exp: 'Experience', expNote: '// work history', now: 'Now', nowNote: '// what I am working on', projects: 'Projects', projectsNote: '// enterprise and personal work', radar: 'Open-source radar', radarNote: '// projects I use and follow',
     tools: 'Toolchain', toolsNote: '// technologies I have worked with', stats: 'Stats', statsNote: '// updated automatically',
     privateBadge: 'private · enterprise', updated: 'updated', noDesc: 'No description yet.',
     contrib: (n) => `${n} contributions · last 12 months`, repos: (n) => `${n} public ${n === 1 ? 'repo' : 'repos'}`, stars: (n) => `${n} ${n === 1 ? 'star' : 'stars'}`,
@@ -229,6 +229,19 @@ function experience(c, lang) {
   return svg(W, H, windowFrame(c, 0, 0, W, H, 34, 'git log --graph · career') + rail + '\n' + b);
 }
 
+const kfmt = (n) => (n >= 1000 ? (n / 1000).toFixed(n >= 100000 ? 0 : 1) + 'k' : String(n));
+function radarCard(c, lang, x) {
+  const w = 290, h = 124, [owner, name] = x.repo.split('/');
+  let b = `<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="12" fill="${c.card}" stroke="${c.stroke}"/>
+<rect x=".5" y=".5" width="4" height="${h - 1}" rx="2" fill="${LANG_COLORS[x.language] || c.accent}"/>
+<text x="18" y="24" class="mono" font-size="10.5" fill="${c.dim}">${esc(owner)} /</text>
+<text x="18" y="43" class="mono" font-size="13" font-weight="700" fill="${c.text}">${esc(name.length > 30 ? name.slice(0, 29) + '…' : name)}</text>`;
+  if (x.stars != null) b += `<text x="${w - 16}" y="24" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="${c.str}">★ ${kfmt(x.stars)}</text>`;
+  wrap(x[lang], w - 36, 12, 2).forEach((l, i) => { b += `<text x="18" y="${65 + i * 17}" class="sans" font-size="12" fill="${c.muted}">${esc(l)}</text>`; });
+  if (x.language) b += `<circle cx="22" cy="104.5" r="4" fill="${LANG_COLORS[x.language] || c.accent}"/><text x="31" y="108.5" class="mono" font-size="10.5" fill="${c.muted}">${esc(x.language)}</text>`;
+  return svg(w, h, b);
+}
+
 function card(c, lang, p) {
   const w = 440, h = 200, t = T[lang];
   let b = `<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="12" fill="${c.card}" stroke="${c.stroke}"/>
@@ -238,7 +251,7 @@ function card(c, lang, p) {
     ? '<rect x="1.5" y="6.5" width="11" height="8" rx="1.5"/><path d="M4 6.5V4.5a3 3 0 0 1 6 0v2"/>'
     : '<path d="M1 2.5A1.5 1.5 0 0 1 2.5 1H12v12H2.5A1.5 1.5 0 0 0 1 14.5z"/><path d="M1 14.5A1.5 1.5 0 0 1 2.5 13H12v2.5H2.5"/>'}</g>
 <text x="40" y="24" class="mono" font-size="13" font-weight="700" fill="${c.text}">${esc(p.title)}</text>
-<text x="422" y="24" text-anchor="end" class="mono" font-size="11" fill="${p.private ? c.accent : c.muted}">${esc(p.private ? t.privateBadge : `★ ${p.stars}   ⑂ ${p.forks}`)}</text>\n`;
+<text x="422" y="24" text-anchor="end" class="mono" font-size="11" fill="${p.private ? c.accent : c.muted}">${esc(p.private ? (p.badge || t.privateBadge) : `★ ${p.stars}   ⑂ ${p.forks}`)}</text>\n`;
   wrap(p.description || t.noDesc, 396, 13.5, 3).forEach((l, i) => {
     b += `<text x="20" y="${68 + i * 21}" class="sans" font-size="13.5" fill="${c.muted}">${esc(l)}</text>`;
   });
@@ -419,6 +432,16 @@ async function loadData() {
 
 // ---------- çıktı ----------
 const data = await loadData();
+// Açık kaynak radarı: yıldız ve dil bilgisi data/showcase.json'da tutulur; token varsa tazelenir
+const showcaseFile = fileURLToPath(new URL('./data/showcase.json', import.meta.url));
+const showcase = existsSync(showcaseFile) ? JSON.parse(readFileSync(showcaseFile, 'utf8')) : {};
+if (TOKEN && !OFFLINE) {
+  for (const x of cfg.showcase || []) {
+    try { const r = await gh(`/repos/${x.repo}`); showcase[x.repo] = { stars: r.stargazers_count, language: r.language }; } catch (e) { console.warn(x.repo, e.message); }
+  }
+  await mkdir(new URL('./data/', import.meta.url), { recursive: true });
+  await writeFile(showcaseFile, JSON.stringify(showcase, null, 2) + '\n');
+}
 const root = new URL('./', import.meta.url);
 const files = new Map();
 const put = (name, fn) => { for (const th of ['dark', 'light']) files.set(`assets/${name}-${th}.svg`, fn(THEMES[th])); };
@@ -431,7 +454,7 @@ if (hasSnake) put('snake', (c) => snake(c, data.calendar));
 for (const lang of ['tr', 'en']) {
   const t = T[lang];
   const projects = [
-    ...cfg.work.map((w, i) => ({ id: `work-${i + 1}`, private: true, title: w.title[lang], description: w.description[lang], tech: w.tech.map((name) => ({ name })) })),
+    ...cfg.work.map((w, i) => ({ id: `work-${i + 1}`, private: true, badge: w.org ? `${w.org} · ${w.kind[lang]}` : w.kind[lang], title: w.title[lang], description: w.description[lang], tech: w.tech.map((name) => ({ name })) })),
     ...data.repos.map((r) => ({ id: `repo-${r.name}`, title: r.name, url: r.url, description: r.description, stars: r.stars, forks: r.forks, tech: r.tech, updated: ago(r.pushed, lang) })),
   ];
   put(`${lang}/switch`, (c) => switcher(c, lang));
@@ -442,6 +465,13 @@ for (const lang of ['tr', 'en']) {
   put(`${lang}/experience`, (c) => experience(c, lang));
   put(`${lang}/region-projects`, (c) => region(c, t.projects, t.projectsNote));
   for (const p of projects) put(`${lang}/card-${p.id}`, (c) => card(c, lang, p));
+  const radar = (cfg.showcase || []).map((x) => ({ ...x, ...(showcase[x.repo] || {}) }));
+  put(`${lang}/region-radar`, (c) => region(c, t.radar, t.radarNote));
+  for (const x of radar) put(`${lang}/radar-${x.repo.replace('/', '--')}`, (c) => radarCard(c, lang, x));
+  const radarRows = [];
+  for (let i = 0; i < radar.length; i += 3) {
+    radarRows.push('<p>\n' + radar.slice(i, i + 3).map((x) => `<a href="https://github.com/${x.repo}">${pic(`${lang}/radar-${x.repo.replace('/', '--')}`, `${x.repo} — ${x[lang]}`, 'width="32.5%"')}</a>`).join('\n') + '\n</p>');
+  }
   put(`${lang}/region-tools`, (c) => region(c, t.tools, t.toolsNote));
   put(`${lang}/toolchain`, (c) => toolchain(c, lang));
   put(`${lang}/region-stats`, (c) => region(c, t.stats, t.statsNote));
@@ -477,6 +507,10 @@ ${pic(`${lang}/region-projects`, t.projects, 'width="100%"')}
 ${rows.join('\n')}
 
 <sub><a href="${base}?tab=repositories">${t.allRepos}</a></sub>
+
+${pic(`${lang}/region-radar`, t.radar, 'width="100%"')}
+
+${radarRows.join('\n')}
 
 ${pic(`${lang}/region-tools`, t.tools, 'width="100%"')}
 

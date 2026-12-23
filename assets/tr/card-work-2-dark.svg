@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" fill="none">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono','Cascadia Code','JetBrains Mono',Menlo,Consolas,monospace}
+.pre{white-space:pre}
+.caret{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="439" height="199" rx="12" fill="#0f1319" stroke="#222a35"/>
+<path d="M.5 38V12A11.5 11.5 0 0 1 12 .5H428A11.5 11.5 0 0 1 439.5 12V38z" fill="#0a0d12"/>
+<line x1="0" y1="38" x2="440" y2="38" stroke="#222a35"/>
+<g transform="translate(18 12)" stroke="#4fd1a5" stroke-width="1.5" stroke-linejoin="round"><rect x="1.5" y="6.5" width="11" height="8" rx="1.5"/><path d="M4 6.5V4.5a3 3 0 0 1 6 0v2"/></g>
+<text x="40" y="24" class="mono" font-size="13" font-weight="700" fill="#dbe1ea">Hibe Sistemi · Web Arayüzü</text>
+<text x="422" y="24" text-anchor="end" class="mono" font-size="11" fill="#4fd1a5">Me Corporation · özel</text>
+<text x="20" y="68" class="sans" font-size="13.5" fill="#8b96a6">Aynı platformun vatandaş ve memur ekranları; rol tabanlı</text><text x="20" y="89" class="sans" font-size="13.5" fill="#8b96a6">paneller, başvuru ve değerlendirme akışlarına katkı.</text><circle cx="24" cy="156.5" r="4" fill="#4fd1a5"/><text x="33" y="160.5" class="mono" font-size="11" fill="#8b96a6">Next.js</text><circle cx="92.2" cy="156.5" r="4" fill="#4fd1a5"/><text x="101.2" y="160.5" class="mono" font-size="11" fill="#8b96a6">React</text><circle cx="147.2" cy="156.5" r="4" fill="#3178c6"/><text x="156.2" y="160.5" class="mono" font-size="11" fill="#8b96a6">TypeScript</text><circle cx="235.2" cy="156.5" r="4" fill="#4fd1a5"/><text x="244.2" y="160.5" class="mono" font-size="11" fill="#8b96a6">Tailwind CSS</text>
+</svg>

@@ -1,0 +1,98 @@
+{
+  "anthropics/skills": {
+    "stars": 211129,
+    "language": "Python"
+  },
+  "obra/superpowers": {
+    "stars": 342645,
+    "language": "Shell"
+  },
+  "OthmanAdi/planning-with-files": {
+    "stars": 28750,
+    "language": "Shell"
+  },
+  "anthropics/claude-code": {
+    "stars": 160198,
+    "language": "TypeScript"
+  },
+  "anthropics/claude-agent-sdk-python": {
+    "stars": 8847,
+    "language": "Python"
+  },
+  "anthropics/claude-cookbooks": {
+    "stars": 56659,
+    "language": "Jupyter Notebook"
+  },
+  "anthropics/anthropic-sdk-python": {
+    "stars": 4215,
+    "language": "Python"
+  },
+  "anthropics/anthropic-sdk-csharp": {
+    "stars": 352,
+    "language": "C#"
+  },
+  "modelcontextprotocol/servers": {
+    "stars": 93118,
+    "language": "TypeScript"
+  },
+  "modelcontextprotocol/csharp-sdk": {
+    "stars": 4704,
+    "language": "C#"
+  },
+  "github/github-mcp-server": {
+    "stars": 35498,
+    "language": "Go"
+  },
+  "microsoft/playwright-mcp": {
+    "stars": 41367,
+    "language": "TypeScript"
+  },
+  "microsoft/semantic-kernel": {
+    "stars": 28906,
+    "language": "C#"
+  },
+  "microsoft/agent-framework": {
+    "stars": 464,
+    "language": "Python"
+  },
+  "dotnet/extensions": {
+    "stars": 3291,
+    "language": "C#"
+  },
+  "microsoft/autogen": {
+    "stars": 62042,
+    "language": "Python"
+  },
+  "langchain-ai/langgraph": {
+    "stars": 46691,
+    "language": "Python"
+  },
+  "run-llama/llama_index": {
+    "stars": 53375,
+    "language": "Python"
+  },
+  "microsoft/markitdown": {
+    "stars": 203863,
+    "language": "Python"
+  },
+  "ollama/ollama": {
+    "stars": 191156,
+    "language": "Go"
+  },
+  "ggml-org/llama.cpp": {
+    "stars": 140340,
+    "language": "C++"
+  },
+  "open-webui/open-webui": {
+    "stars": 161828,
+    "language": "Svelte"
+  },
+  "qdrant/qdrant": {
+    "stars": 36154,
+    "language": "Rust"
+  },
+  "abpframework/abp": {
+    "stars": 14480,
+    "language": "C#"
+  }
+}

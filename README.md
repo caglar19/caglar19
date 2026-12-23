@@ -18,11 +18,74 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-projects-dark.svg"><img src="assets/tr/region-projects-light.svg" alt="Projeler" width="100%"></picture>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-1-dark.svg"><img src="assets/tr/card-work-1-light.svg" alt="Hibe Yönetim Sistemi · Backend — Başvuru, değerlendirme, bütçe dağıtımı, sözleşme ve hakediş süreçlerini uçtan uca yöneten kurumsal API." width="49%"></picture>
-<a href="https://github.com/caglar19/CaseStudyFrontend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-repo-CaseStudyFrontend-dark.svg"><img src="assets/tr/card-repo-CaseStudyFrontend-light.svg" alt="CaseStudyFrontend — Açıklama eklenmemiş." width="49%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-1-dark.svg"><img src="assets/tr/card-work-1-light.svg" alt="Hibe Yönetim Sistemi · API — Bakanlık için Kırsal Kalkınma hibe platformu: başvuru, değerlendirme, bütçe dağıtımı, sözleşme, hakediş ve ödeme süreçlerinin API'si." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-2-dark.svg"><img src="assets/tr/card-work-2-light.svg" alt="Hibe Sistemi · Web Arayüzü — Aynı platformun vatandaş ve memur ekranları; rol tabanlı paneller, başvuru ve değerlendirme akışlarına katkı." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-3-dark.svg"><img src="assets/tr/card-work-3-light.svg" alt="Sulama Yönetim Sistemi · API — Sulama yatırımları için başvuru, değerlendirme ve bütçe süreçlerini yöneten kurumsal API." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-4-dark.svg"><img src="assets/tr/card-work-4-light.svg" alt="HitEkstre · Banka Entegrasyonu — Tüm bankalarla entegre ekstre platformu: hesap hareketleri tek ekranda toplanır, gelen transferler SAP Business One'da faturaya dönüşür." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-5-dark.svg"><img src="assets/tr/card-work-5-light.svg" alt="Shopify – SAP Sipariş — Shopify siparişlerinin SAP Business One üzerinden yönetilmesini sağlayan çift yönlü sipariş entegrasyonu." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-6-dark.svg"><img src="assets/tr/card-work-6-light.svg" alt="SAP Fatura Aktarımı — Müşteri sisteminde oluşan faturaların SAP Business One'a otomatik ve manuel aktarımını yapan entegrasyon." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-7-dark.svg"><img src="assets/tr/card-work-7-light.svg" alt="Üretim İzlenebilirlik · SAP — Üretim hattının SAP ile konuşan izlenebilirlik uygulaması; AngularJS arayüz ve MVC tarafında geliştirmeler." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-8-dark.svg"><img src="assets/tr/card-work-8-light.svg" alt="HitDocs — ABP Framework üzerinde DDD katmanlı mimariyle geliştirilen kurumsal doküman çözümü." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-9-dark.svg"><img src="assets/tr/card-work-9-light.svg" alt="IFS ERP ve PDKS Entegrasyonu — Tersane ERP departmanında IFS ERP modülleri için geliştirmeler ve personel devam (PDKS) verisinin entegrasyonu." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-10-dark.svg"><img src="assets/tr/card-work-10-light.svg" alt="Lojistik ve Depo Sistemleri — ABD merkezli lojistik şirketinin fatura, muhasebe ve depo sistemleri; Angular 17'ye taşıma ve mikroservise geçiş." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-11-dark.svg"><img src="assets/tr/card-work-11-light.svg" alt="ApexEdge — Futbol maçları için istatistiksel tahmin sistemi: veri toplama, model kalibrasyonu ve geriye dönük test." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/card-work-12-dark.svg"><img src="assets/tr/card-work-12-light.svg" alt="zirh-ai — Tree-sitter tabanlı çok dilli statik güvenlik analizi (SAST) aracı; YAML kurallarıyla Python, JS, TS ve C# tarar." width="49%"></picture>
 </p>
 
 <sub><a href="https://github.com/caglar19?tab=repositories">tüm repolar →</a></sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-radar-dark.svg"><img src="assets/tr/region-radar-light.svg" alt="Açık kaynak radarı" width="100%"></picture>
+
+<p>
+<a href="https://github.com/anthropics/skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-anthropics--skills-dark.svg"><img src="assets/tr/radar-anthropics--skills-light.svg" alt="anthropics/skills — Agent Skills'in resmi deposu: Claude için yetenek paketleri." width="32.5%"></picture></a>
+<a href="https://github.com/obra/superpowers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-obra--superpowers-dark.svg"><img src="assets/tr/radar-obra--superpowers-light.svg" alt="obra/superpowers — Ajanlar için skill çerçevesi ve yazılım geliştirme metodolojisi." width="32.5%"></picture></a>
+<a href="https://github.com/OthmanAdi/planning-with-files"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-OthmanAdi--planning-with-files-dark.svg"><img src="assets/tr/radar-OthmanAdi--planning-with-files-light.svg" alt="OthmanAdi/planning-with-files — AI kod ajanları için dosya tabanlı planlama skill'i." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/anthropics/claude-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-anthropics--claude-code-dark.svg"><img src="assets/tr/radar-anthropics--claude-code-light.svg" alt="anthropics/claude-code — Terminalde çalışan, kod tabanını anlayan ajan kodlama aracı." width="32.5%"></picture></a>
+<a href="https://github.com/anthropics/claude-agent-sdk-python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-anthropics--claude-agent-sdk-python-dark.svg"><img src="assets/tr/radar-anthropics--claude-agent-sdk-python-light.svg" alt="anthropics/claude-agent-sdk-python — Claude ile kendi ajanlarını kurmak için Python SDK." width="32.5%"></picture></a>
+<a href="https://github.com/anthropics/claude-cookbooks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-anthropics--claude-cookbooks-dark.svg"><img src="assets/tr/radar-anthropics--claude-cookbooks-light.svg" alt="anthropics/claude-cookbooks — Claude kullanımına dair örnek defterler ve tarifler." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/anthropics/anthropic-sdk-python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-anthropics--anthropic-sdk-python-dark.svg"><img src="assets/tr/radar-anthropics--anthropic-sdk-python-light.svg" alt="anthropics/anthropic-sdk-python — Claude API için resmi Python istemcisi." width="32.5%"></picture></a>
+<a href="https://github.com/anthropics/anthropic-sdk-csharp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-anthropics--anthropic-sdk-csharp-dark.svg"><img src="assets/tr/radar-anthropics--anthropic-sdk-csharp-light.svg" alt="anthropics/anthropic-sdk-csharp — Claude API için C# istemcisi." width="32.5%"></picture></a>
+<a href="https://github.com/modelcontextprotocol/servers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-modelcontextprotocol--servers-dark.svg"><img src="assets/tr/radar-modelcontextprotocol--servers-light.svg" alt="modelcontextprotocol/servers — Model Context Protocol referans sunucuları." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/modelcontextprotocol/csharp-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-modelcontextprotocol--csharp-sdk-dark.svg"><img src="assets/tr/radar-modelcontextprotocol--csharp-sdk-light.svg" alt="modelcontextprotocol/csharp-sdk — MCP sunucu ve istemcileri için resmi C# SDK." width="32.5%"></picture></a>
+<a href="https://github.com/github/github-mcp-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-github--github-mcp-server-dark.svg"><img src="assets/tr/radar-github--github-mcp-server-light.svg" alt="github/github-mcp-server — GitHub'ın resmi MCP sunucusu." width="32.5%"></picture></a>
+<a href="https://github.com/microsoft/playwright-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-microsoft--playwright-mcp-dark.svg"><img src="assets/tr/radar-microsoft--playwright-mcp-light.svg" alt="microsoft/playwright-mcp — Ajanlara tarayıcı kullandıran Playwright MCP sunucusu." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/microsoft/semantic-kernel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-microsoft--semantic-kernel-dark.svg"><img src="assets/tr/radar-microsoft--semantic-kernel-light.svg" alt="microsoft/semantic-kernel — LLM'leri .NET uygulamalarına bağlayan orkestrasyon kitaplığı." width="32.5%"></picture></a>
+<a href="https://github.com/microsoft/agent-framework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-microsoft--agent-framework-dark.svg"><img src="assets/tr/radar-microsoft--agent-framework-light.svg" alt="microsoft/agent-framework — Python ve .NET için ajan ve çok ajanlı iş akışı çerçevesi." width="32.5%"></picture></a>
+<a href="https://github.com/dotnet/extensions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-dotnet--extensions-dark.svg"><img src="assets/tr/radar-dotnet--extensions-light.svg" alt="dotnet/extensions — Microsoft.Extensions.AI dahil üretim seviyesi .NET kitaplıkları." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/microsoft/autogen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-microsoft--autogen-dark.svg"><img src="assets/tr/radar-microsoft--autogen-light.svg" alt="microsoft/autogen — Ajan tabanlı yapay zekâ için programlama çerçevesi." width="32.5%"></picture></a>
+<a href="https://github.com/langchain-ai/langgraph"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-langchain-ai--langgraph-dark.svg"><img src="assets/tr/radar-langchain-ai--langgraph-light.svg" alt="langchain-ai/langgraph — Durumlu, dayanıklı ajanlar kurmak için graf çerçevesi." width="32.5%"></picture></a>
+<a href="https://github.com/run-llama/llama_index"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-run-llama--llama_index-dark.svg"><img src="assets/tr/radar-run-llama--llama_index-light.svg" alt="run-llama/llama_index — Belge işleme ve RAG için veri çerçevesi." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/microsoft/markitdown"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-microsoft--markitdown-dark.svg"><img src="assets/tr/radar-microsoft--markitdown-light.svg" alt="microsoft/markitdown — Dosya ve ofis belgelerini Markdown'a çeviren araç." width="32.5%"></picture></a>
+<a href="https://github.com/ollama/ollama"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-ollama--ollama-dark.svg"><img src="assets/tr/radar-ollama--ollama-light.svg" alt="ollama/ollama — Açık modelleri yerelde çalıştırmanın en kısa yolu." width="32.5%"></picture></a>
+<a href="https://github.com/ggml-org/llama.cpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-ggml-org--llama.cpp-dark.svg"><img src="assets/tr/radar-ggml-org--llama.cpp-light.svg" alt="ggml-org/llama.cpp — C/C++ ile LLM çıkarımı." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/open-webui/open-webui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-open-webui--open-webui-dark.svg"><img src="assets/tr/radar-open-webui--open-webui-light.svg" alt="open-webui/open-webui — Yerel ve uzak modeller için kullanıcı dostu AI arayüzü." width="32.5%"></picture></a>
+<a href="https://github.com/qdrant/qdrant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-qdrant--qdrant-dark.svg"><img src="assets/tr/radar-qdrant--qdrant-light.svg" alt="qdrant/qdrant — Yüksek performanslı vektör veritabanı ve arama motoru." width="32.5%"></picture></a>
+<a href="https://github.com/abpframework/abp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/radar-abpframework--abp-dark.svg"><img src="assets/tr/radar-abpframework--abp-light.svg" alt="abpframework/abp — ASP.NET Core için açık kaynak uygulama çatısı." width="32.5%"></picture></a>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-tools-dark.svg"><img src="assets/tr/region-tools-light.svg" alt="Araç zinciri" width="100%"></picture>
 

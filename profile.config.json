@@ -88,25 +88,256 @@
   },
   "work": [
     {
+      "org": "Me Corporation",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
       "title": {
-        "tr": "Hibe Yönetim Sistemi · Backend",
-        "en": "Grant Management System · Backend"
+        "tr": "Hibe Yönetim Sistemi · API",
+        "en": "Grant Management · API"
       },
       "description": {
-        "tr": "Başvuru, değerlendirme, bütçe dağıtımı, sözleşme ve hakediş süreçlerini uçtan uca yöneten kurumsal API.",
-        "en": "Enterprise API covering applications, evaluation, budget allocation, contracts and progress payments end to end."
+        "tr": "Bakanlık için Kırsal Kalkınma hibe platformu: başvuru, değerlendirme, bütçe dağıtımı, sözleşme, hakediş ve ödeme süreçlerinin API'si.",
+        "en": "Rural development grant platform for the Ministry: API for applications, evaluation, budget allocation, contracts and payments."
       },
       "tech": [
-        "C#",
         ".NET 9",
+        "CQRS",
         "EF Core",
         "SQL Server",
         "Hangfire"
       ]
+    },
+    {
+      "org": "Me Corporation",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "Hibe Sistemi · Web Arayüzü",
+        "en": "Grant System · Web UI"
+      },
+      "description": {
+        "tr": "Aynı platformun vatandaş ve memur ekranları; rol tabanlı paneller, başvuru ve değerlendirme akışlarına katkı.",
+        "en": "Citizen and officer screens of the same platform; contributions to role-based panels, application and evaluation flows."
+      },
+      "tech": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "org": "Me Corporation",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "Sulama Yönetim Sistemi · API",
+        "en": "Irrigation Management · API"
+      },
+      "description": {
+        "tr": "Sulama yatırımları için başvuru, değerlendirme ve bütçe süreçlerini yöneten kurumsal API.",
+        "en": "Enterprise API managing application, evaluation and budget processes for irrigation investments."
+      },
+      "tech": [
+        ".NET 9",
+        "EF Core",
+        "SQL Server"
+      ]
+    },
+    {
+      "org": "Hitsoft",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "HitEkstre · Banka Entegrasyonu",
+        "en": "HitEkstre · Bank Integration"
+      },
+      "description": {
+        "tr": "Tüm bankalarla entegre ekstre platformu: hesap hareketleri tek ekranda toplanır, gelen transferler SAP Business One'da faturaya dönüşür.",
+        "en": "Statement platform integrated with all banks: account movements in one screen, incoming transfers turned into invoices in SAP Business One."
+      },
+      "tech": [
+        "SAP Business One",
+        "ABP",
+        ".NET",
+        "Banka API"
+      ]
+    },
+    {
+      "org": "Hitsoft",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "Shopify – SAP Sipariş",
+        "en": "Shopify – SAP Orders"
+      },
+      "description": {
+        "tr": "Shopify siparişlerinin SAP Business One üzerinden yönetilmesini sağlayan çift yönlü sipariş entegrasyonu.",
+        "en": "Two-way order integration that lets Shopify orders be managed from SAP Business One."
+      },
+      "tech": [
+        "SAP Business One",
+        "Shopify API",
+        ".NET"
+      ]
+    },
+    {
+      "org": "Hitsoft",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "SAP Fatura Aktarımı",
+        "en": "SAP Invoice Transfer"
+      },
+      "description": {
+        "tr": "Müşteri sisteminde oluşan faturaların SAP Business One'a otomatik ve manuel aktarımını yapan entegrasyon.",
+        "en": "Integration that transfers invoices created in the customer system to SAP Business One, automatically or manually."
+      },
+      "tech": [
+        "SAP Business One",
+        ".NET",
+        "SQL"
+      ]
+    },
+    {
+      "org": "Hitsoft",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "Üretim İzlenebilirlik · SAP",
+        "en": "Production Traceability · SAP"
+      },
+      "description": {
+        "tr": "Üretim hattının SAP ile konuşan izlenebilirlik uygulaması; AngularJS arayüz ve MVC tarafında geliştirmeler.",
+        "en": "Traceability application for the production line talking to SAP; work on the AngularJS front end and MVC side."
+      },
+      "tech": [
+        "SAP Business One",
+        "AngularJS",
+        "ASP.NET MVC"
+      ]
+    },
+    {
+      "org": "Hitsoft",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "HitDocs",
+        "en": "HitDocs"
+      },
+      "description": {
+        "tr": "ABP Framework üzerinde DDD katmanlı mimariyle geliştirilen kurumsal doküman çözümü.",
+        "en": "Enterprise document solution built on ABP Framework with a layered DDD architecture."
+      },
+      "tech": [
+        "ABP",
+        "DDD",
+        ".NET 9",
+        "OpenIddict"
+      ]
+    },
+    {
+      "org": "Tersan",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "IFS ERP ve PDKS Entegrasyonu",
+        "en": "IFS ERP & PDKS Integration"
+      },
+      "description": {
+        "tr": "Tersane ERP departmanında IFS ERP modülleri için geliştirmeler ve personel devam (PDKS) verisinin entegrasyonu.",
+        "en": "Development for IFS ERP modules in a shipyard ERP department and integration of time-attendance (PDKS) data."
+      },
+      "tech": [
+        "IFS ERP",
+        ".NET",
+        "SQL"
+      ]
+    },
+    {
+      "org": "Forceget",
+      "kind": {
+        "tr": "özel",
+        "en": "private"
+      },
+      "title": {
+        "tr": "Lojistik ve Depo Sistemleri",
+        "en": "Logistics & Warehouse Systems"
+      },
+      "description": {
+        "tr": "ABD merkezli lojistik şirketinin fatura, muhasebe ve depo sistemleri; Angular 17'ye taşıma ve mikroservise geçiş.",
+        "en": "Invoicing, accounting and warehouse systems of a US-based logistics company; Angular 17 migration and move to microservices."
+      },
+      "tech": [
+        ".NET",
+        "Angular",
+        "MongoDB",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "org": null,
+      "kind": {
+        "tr": "kişisel",
+        "en": "personal"
+      },
+      "title": {
+        "tr": "ApexEdge",
+        "en": "ApexEdge"
+      },
+      "description": {
+        "tr": "Futbol maçları için istatistiksel tahmin sistemi: veri toplama, model kalibrasyonu ve geriye dönük test.",
+        "en": "Statistical prediction system for football matches: data collection, model calibration and backtesting."
+      },
+      "tech": [
+        ".NET 10",
+        "ABP",
+        "PostgreSQL",
+        "React"
+      ]
+    },
+    {
+      "org": null,
+      "kind": {
+        "tr": "kişisel",
+        "en": "personal"
+      },
+      "title": {
+        "tr": "zirh-ai",
+        "en": "zirh-ai"
+      },
+      "description": {
+        "tr": "Tree-sitter tabanlı çok dilli statik güvenlik analizi (SAST) aracı; YAML kurallarıyla Python, JS, TS ve C# tarar.",
+        "en": "Tree-sitter based multi-language static security analysis (SAST) tool; scans Python, JS, TS and C# with YAML rules."
+      },
+      "tech": [
+        "Rust",
+        "Tree-sitter",
+        "SAST"
+      ]
     }
   ],
   "excludeRepos": [
-    "caglar19"
+    "caglar19",
+    "CaseStudyFrontend"
   ],
   "toolchain": [
     {
@@ -259,8 +490,8 @@
         "en": "Istanbul"
       },
       "summary": {
-        "tr": "SAP Business One çözüm ortağında ABP Framework ile katmanlı (DDD) ve mikroservis projeleri; Shopify–SAP sipariş, fatura aktarımı ve banka ekstresi (HitEkstre) entegrasyonları.",
-        "en": "Layered (DDD) and microservice projects with ABP Framework at an SAP Business One partner; Shopify–SAP order, invoice transfer and bank statement (HitEkstre) integrations."
+        "tr": "SAP Business One çözüm ortağında ABP Framework ile katmanlı (DDD) ve mikroservis projeleri; tüm bankalarla entegre ekstre platformu HitEkstre, Shopify–SAP sipariş ve SAP fatura aktarımı entegrasyonları.",
+        "en": "Layered (DDD) and microservice projects with ABP Framework at an SAP Business One partner; HitEkstre, a statement platform integrated with all banks, plus Shopify–SAP order and SAP invoice transfer integrations."
       },
       "tech": [
         "SAP Business One",
@@ -409,5 +640,127 @@
     "React": "react",
     "Next.js": "nextjs",
     "Tailwind CSS": "tailwindcss"
-  }
+  },
+  "showcase": [
+    {
+      "repo": "anthropics/skills",
+      "tr": "Agent Skills'in resmi deposu: Claude için yetenek paketleri.",
+      "en": "Official Agent Skills repository: capability packs for Claude."
+    },
+    {
+      "repo": "obra/superpowers",
+      "tr": "Ajanlar için skill çerçevesi ve yazılım geliştirme metodolojisi.",
+      "en": "Agentic skills framework and software development methodology."
+    },
+    {
+      "repo": "OthmanAdi/planning-with-files",
+      "tr": "AI kod ajanları için dosya tabanlı planlama skill'i.",
+      "en": "File-based planning skill for AI coding agents."
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "tr": "Terminalde çalışan, kod tabanını anlayan ajan kodlama aracı.",
+      "en": "Agentic coding tool that lives in the terminal and understands your codebase."
+    },
+    {
+      "repo": "anthropics/claude-agent-sdk-python",
+      "tr": "Claude ile kendi ajanlarını kurmak için Python SDK.",
+      "en": "Python SDK for building your own agents with Claude."
+    },
+    {
+      "repo": "anthropics/claude-cookbooks",
+      "tr": "Claude kullanımına dair örnek defterler ve tarifler.",
+      "en": "Notebooks and recipes for working with Claude."
+    },
+    {
+      "repo": "anthropics/anthropic-sdk-python",
+      "tr": "Claude API için resmi Python istemcisi.",
+      "en": "Official Python client for the Claude API."
+    },
+    {
+      "repo": "anthropics/anthropic-sdk-csharp",
+      "tr": "Claude API için C# istemcisi.",
+      "en": "C# client for the Claude API."
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "tr": "Model Context Protocol referans sunucuları.",
+      "en": "Model Context Protocol reference servers."
+    },
+    {
+      "repo": "modelcontextprotocol/csharp-sdk",
+      "tr": "MCP sunucu ve istemcileri için resmi C# SDK.",
+      "en": "Official C# SDK for MCP servers and clients."
+    },
+    {
+      "repo": "github/github-mcp-server",
+      "tr": "GitHub'ın resmi MCP sunucusu.",
+      "en": "GitHub's official MCP server."
+    },
+    {
+      "repo": "microsoft/playwright-mcp",
+      "tr": "Ajanlara tarayıcı kullandıran Playwright MCP sunucusu.",
+      "en": "Playwright MCP server that lets agents drive a browser."
+    },
+    {
+      "repo": "microsoft/semantic-kernel",
+      "tr": "LLM'leri .NET uygulamalarına bağlayan orkestrasyon kitaplığı.",
+      "en": "Orchestration library that brings LLMs into .NET apps."
+    },
+    {
+      "repo": "microsoft/agent-framework",
+      "tr": "Python ve .NET için ajan ve çok ajanlı iş akışı çerçevesi.",
+      "en": "Agent and multi-agent workflow framework for Python and .NET."
+    },
+    {
+      "repo": "dotnet/extensions",
+      "tr": "Microsoft.Extensions.AI dahil üretim seviyesi .NET kitaplıkları.",
+      "en": "Production-grade .NET libraries including Microsoft.Extensions.AI."
+    },
+    {
+      "repo": "microsoft/autogen",
+      "tr": "Ajan tabanlı yapay zekâ için programlama çerçevesi.",
+      "en": "A programming framework for agentic AI."
+    },
+    {
+      "repo": "langchain-ai/langgraph",
+      "tr": "Durumlu, dayanıklı ajanlar kurmak için graf çerçevesi.",
+      "en": "Graph framework for building stateful, resilient agents."
+    },
+    {
+      "repo": "run-llama/llama_index",
+      "tr": "Belge işleme ve RAG için veri çerçevesi.",
+      "en": "Data framework for document processing and RAG."
+    },
+    {
+      "repo": "microsoft/markitdown",
+      "tr": "Dosya ve ofis belgelerini Markdown'a çeviren araç.",
+      "en": "Tool for converting files and office documents to Markdown."
+    },
+    {
+      "repo": "ollama/ollama",
+      "tr": "Açık modelleri yerelde çalıştırmanın en kısa yolu.",
+      "en": "The shortest path to running open models locally."
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "tr": "C/C++ ile LLM çıkarımı.",
+      "en": "LLM inference in C/C++."
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "tr": "Yerel ve uzak modeller için kullanıcı dostu AI arayüzü.",
+      "en": "User-friendly AI interface for local and remote models."
+    },
+    {
+      "repo": "qdrant/qdrant",
+      "tr": "Yüksek performanslı vektör veritabanı ve arama motoru.",
+      "en": "High-performance vector database and search engine."
+    },
+    {
+      "repo": "abpframework/abp",
+      "tr": "ASP.NET Core için açık kaynak uygulama çatısı.",
+      "en": "Open-source application framework for ASP.NET Core."
+    }
+  ]
 }

@@ -18,11 +18,74 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-projects-dark.svg"><img src="assets/en/region-projects-light.svg" alt="Projects" width="100%"></picture>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-1-dark.svg"><img src="assets/en/card-work-1-light.svg" alt="Grant Management System · Backend — Enterprise API covering applications, evaluation, budget allocation, contracts and progress payments end to end." width="49%"></picture>
-<a href="https://github.com/caglar19/CaseStudyFrontend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-repo-CaseStudyFrontend-dark.svg"><img src="assets/en/card-repo-CaseStudyFrontend-light.svg" alt="CaseStudyFrontend — No description yet." width="49%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-1-dark.svg"><img src="assets/en/card-work-1-light.svg" alt="Grant Management · API — Rural development grant platform for the Ministry: API for applications, evaluation, budget allocation, contracts and payments." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-2-dark.svg"><img src="assets/en/card-work-2-light.svg" alt="Grant System · Web UI — Citizen and officer screens of the same platform; contributions to role-based panels, application and evaluation flows." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-3-dark.svg"><img src="assets/en/card-work-3-light.svg" alt="Irrigation Management · API — Enterprise API managing application, evaluation and budget processes for irrigation investments." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-4-dark.svg"><img src="assets/en/card-work-4-light.svg" alt="HitEkstre · Bank Integration — Statement platform integrated with all banks: account movements in one screen, incoming transfers turned into invoices in SAP Business One." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-5-dark.svg"><img src="assets/en/card-work-5-light.svg" alt="Shopify – SAP Orders — Two-way order integration that lets Shopify orders be managed from SAP Business One." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-6-dark.svg"><img src="assets/en/card-work-6-light.svg" alt="SAP Invoice Transfer — Integration that transfers invoices created in the customer system to SAP Business One, automatically or manually." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-7-dark.svg"><img src="assets/en/card-work-7-light.svg" alt="Production Traceability · SAP — Traceability application for the production line talking to SAP; work on the AngularJS front end and MVC side." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-8-dark.svg"><img src="assets/en/card-work-8-light.svg" alt="HitDocs — Enterprise document solution built on ABP Framework with a layered DDD architecture." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-9-dark.svg"><img src="assets/en/card-work-9-light.svg" alt="IFS ERP &amp; PDKS Integration — Development for IFS ERP modules in a shipyard ERP department and integration of time-attendance (PDKS) data." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-10-dark.svg"><img src="assets/en/card-work-10-light.svg" alt="Logistics &amp; Warehouse Systems — Invoicing, accounting and warehouse systems of a US-based logistics company; Angular 17 migration and move to microservices." width="49%"></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-11-dark.svg"><img src="assets/en/card-work-11-light.svg" alt="ApexEdge — Statistical prediction system for football matches: data collection, model calibration and backtesting." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/card-work-12-dark.svg"><img src="assets/en/card-work-12-light.svg" alt="zirh-ai — Tree-sitter based multi-language static security analysis (SAST) tool; scans Python, JS, TS and C# with YAML rules." width="49%"></picture>
 </p>
 
 <sub><a href="https://github.com/caglar19?tab=repositories">all repositories →</a></sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-radar-dark.svg"><img src="assets/en/region-radar-light.svg" alt="Open-source radar" width="100%"></picture>
+
+<p>
+<a href="https://github.com/anthropics/skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-anthropics--skills-dark.svg"><img src="assets/en/radar-anthropics--skills-light.svg" alt="anthropics/skills — Official Agent Skills repository: capability packs for Claude." width="32.5%"></picture></a>
+<a href="https://github.com/obra/superpowers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-obra--superpowers-dark.svg"><img src="assets/en/radar-obra--superpowers-light.svg" alt="obra/superpowers — Agentic skills framework and software development methodology." width="32.5%"></picture></a>
+<a href="https://github.com/OthmanAdi/planning-with-files"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-OthmanAdi--planning-with-files-dark.svg"><img src="assets/en/radar-OthmanAdi--planning-with-files-light.svg" alt="OthmanAdi/planning-with-files — File-based planning skill for AI coding agents." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/anthropics/claude-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-anthropics--claude-code-dark.svg"><img src="assets/en/radar-anthropics--claude-code-light.svg" alt="anthropics/claude-code — Agentic coding tool that lives in the terminal and understands your codebase." width="32.5%"></picture></a>
+<a href="https://github.com/anthropics/claude-agent-sdk-python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-anthropics--claude-agent-sdk-python-dark.svg"><img src="assets/en/radar-anthropics--claude-agent-sdk-python-light.svg" alt="anthropics/claude-agent-sdk-python — Python SDK for building your own agents with Claude." width="32.5%"></picture></a>
+<a href="https://github.com/anthropics/claude-cookbooks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-anthropics--claude-cookbooks-dark.svg"><img src="assets/en/radar-anthropics--claude-cookbooks-light.svg" alt="anthropics/claude-cookbooks — Notebooks and recipes for working with Claude." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/anthropics/anthropic-sdk-python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-anthropics--anthropic-sdk-python-dark.svg"><img src="assets/en/radar-anthropics--anthropic-sdk-python-light.svg" alt="anthropics/anthropic-sdk-python — Official Python client for the Claude API." width="32.5%"></picture></a>
+<a href="https://github.com/anthropics/anthropic-sdk-csharp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-anthropics--anthropic-sdk-csharp-dark.svg"><img src="assets/en/radar-anthropics--anthropic-sdk-csharp-light.svg" alt="anthropics/anthropic-sdk-csharp — C# client for the Claude API." width="32.5%"></picture></a>
+<a href="https://github.com/modelcontextprotocol/servers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-modelcontextprotocol--servers-dark.svg"><img src="assets/en/radar-modelcontextprotocol--servers-light.svg" alt="modelcontextprotocol/servers — Model Context Protocol reference servers." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/modelcontextprotocol/csharp-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-modelcontextprotocol--csharp-sdk-dark.svg"><img src="assets/en/radar-modelcontextprotocol--csharp-sdk-light.svg" alt="modelcontextprotocol/csharp-sdk — Official C# SDK for MCP servers and clients." width="32.5%"></picture></a>
+<a href="https://github.com/github/github-mcp-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-github--github-mcp-server-dark.svg"><img src="assets/en/radar-github--github-mcp-server-light.svg" alt="github/github-mcp-server — GitHub's official MCP server." width="32.5%"></picture></a>
+<a href="https://github.com/microsoft/playwright-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-microsoft--playwright-mcp-dark.svg"><img src="assets/en/radar-microsoft--playwright-mcp-light.svg" alt="microsoft/playwright-mcp — Playwright MCP server that lets agents drive a browser." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/microsoft/semantic-kernel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-microsoft--semantic-kernel-dark.svg"><img src="assets/en/radar-microsoft--semantic-kernel-light.svg" alt="microsoft/semantic-kernel — Orchestration library that brings LLMs into .NET apps." width="32.5%"></picture></a>
+<a href="https://github.com/microsoft/agent-framework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-microsoft--agent-framework-dark.svg"><img src="assets/en/radar-microsoft--agent-framework-light.svg" alt="microsoft/agent-framework — Agent and multi-agent workflow framework for Python and .NET." width="32.5%"></picture></a>
+<a href="https://github.com/dotnet/extensions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-dotnet--extensions-dark.svg"><img src="assets/en/radar-dotnet--extensions-light.svg" alt="dotnet/extensions — Production-grade .NET libraries including Microsoft.Extensions.AI." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/microsoft/autogen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-microsoft--autogen-dark.svg"><img src="assets/en/radar-microsoft--autogen-light.svg" alt="microsoft/autogen — A programming framework for agentic AI." width="32.5%"></picture></a>
+<a href="https://github.com/langchain-ai/langgraph"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-langchain-ai--langgraph-dark.svg"><img src="assets/en/radar-langchain-ai--langgraph-light.svg" alt="langchain-ai/langgraph — Graph framework for building stateful, resilient agents." width="32.5%"></picture></a>
+<a href="https://github.com/run-llama/llama_index"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-run-llama--llama_index-dark.svg"><img src="assets/en/radar-run-llama--llama_index-light.svg" alt="run-llama/llama_index — Data framework for document processing and RAG." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/microsoft/markitdown"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-microsoft--markitdown-dark.svg"><img src="assets/en/radar-microsoft--markitdown-light.svg" alt="microsoft/markitdown — Tool for converting files and office documents to Markdown." width="32.5%"></picture></a>
+<a href="https://github.com/ollama/ollama"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-ollama--ollama-dark.svg"><img src="assets/en/radar-ollama--ollama-light.svg" alt="ollama/ollama — The shortest path to running open models locally." width="32.5%"></picture></a>
+<a href="https://github.com/ggml-org/llama.cpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-ggml-org--llama.cpp-dark.svg"><img src="assets/en/radar-ggml-org--llama.cpp-light.svg" alt="ggml-org/llama.cpp — LLM inference in C/C++." width="32.5%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/open-webui/open-webui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-open-webui--open-webui-dark.svg"><img src="assets/en/radar-open-webui--open-webui-light.svg" alt="open-webui/open-webui — User-friendly AI interface for local and remote models." width="32.5%"></picture></a>
+<a href="https://github.com/qdrant/qdrant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-qdrant--qdrant-dark.svg"><img src="assets/en/radar-qdrant--qdrant-light.svg" alt="qdrant/qdrant — High-performance vector database and search engine." width="32.5%"></picture></a>
+<a href="https://github.com/abpframework/abp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/radar-abpframework--abp-dark.svg"><img src="assets/en/radar-abpframework--abp-light.svg" alt="abpframework/abp — Open-source application framework for ASP.NET Core." width="32.5%"></picture></a>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-tools-dark.svg"><img src="assets/en/region-tools-light.svg" alt="Toolchain" width="100%"></picture>
 

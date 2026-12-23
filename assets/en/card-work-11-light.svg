@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" fill="none">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono','Cascadia Code','JetBrains Mono',Menlo,Consolas,monospace}
+.pre{white-space:pre}
+.caret{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="439" height="199" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<path d="M.5 38V12A11.5 11.5 0 0 1 12 .5H428A11.5 11.5 0 0 1 439.5 12V38z" fill="#eaeef2"/>
+<line x1="0" y1="38" x2="440" y2="38" stroke="#d0d7de"/>
+<g transform="translate(18 12)" stroke="#0a7f5a" stroke-width="1.5" stroke-linejoin="round"><rect x="1.5" y="6.5" width="11" height="8" rx="1.5"/><path d="M4 6.5V4.5a3 3 0 0 1 6 0v2"/></g>
+<text x="40" y="24" class="mono" font-size="13" font-weight="700" fill="#1f2328">ApexEdge</text>
+<text x="422" y="24" text-anchor="end" class="mono" font-size="11" fill="#0a7f5a">personal</text>
+<text x="20" y="68" class="sans" font-size="13.5" fill="#59636e">Statistical prediction system for football matches: data</text><text x="20" y="89" class="sans" font-size="13.5" fill="#59636e">collection, model calibration and backtesting.</text><circle cx="24" cy="156.5" r="4" fill="#0a7f5a"/><text x="33" y="160.5" class="mono" font-size="11" fill="#59636e">.NET 10</text><circle cx="92.2" cy="156.5" r="4" fill="#0a7f5a"/><text x="101.2" y="160.5" class="mono" font-size="11" fill="#59636e">ABP</text><circle cx="134" cy="156.5" r="4" fill="#0a7f5a"/><text x="143" y="160.5" class="mono" font-size="11" fill="#59636e">PostgreSQL</text><circle cx="222" cy="156.5" r="4" fill="#0a7f5a"/><text x="231" y="160.5" class="mono" font-size="11" fill="#59636e">React</text>
+</svg>
