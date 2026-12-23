@@ -1,0 +1,378 @@
+{
+  "login": "caglar19",
+  "name": [
+    "Çağlar",
+    "Çakmak"
+  ],
+  "namespace": "CaglarCakmak",
+  "role": "Software Engineer",
+  "since": 2021,
+  "tagline": {
+    "tr": [
+      "Kurumsal sistemler, ERP entegrasyonları",
+      "ve .NET ile ölçeklenen backend'ler."
+    ],
+    "en": [
+      "Enterprise systems, ERP integrations",
+      "and backends that scale with .NET."
+    ]
+  },
+  "chips": {
+    "tr": [
+      "İstanbul",
+      "2021'den beri",
+      ".NET · SAP"
+    ],
+    "en": [
+      "Istanbul",
+      "since 2021",
+      ".NET · SAP"
+    ]
+  },
+  "links": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/%C3%A7a%C4%9Flar-%C3%A7-487815ba"
+    }
+  ],
+  "code": {
+    "tr": [
+      "// yazılım mühendisi · kurumsal sistemler ve entegrasyon",
+      "namespace CaglarCakmak;",
+      "",
+      "public sealed class Developer : ISoftwareEngineer",
+      "{",
+      "    string Role => \"Software Engineer\";",
+      "    string[] Stack => [\"C#\", \".NET\", \"SQL\", \"Angular\"];",
+      "    string[] Focus => [\"ERP\", \"CQRS\", \"entegrasyon\"];",
+      "",
+      "    public async Task ShipAsync(Feature feature)",
+      "    {",
+      "        await Build(feature);",
+      "        await Verify(feature); // önce kanıt, sonra \"bitti\"",
+      "        await Release(feature);",
+      "    }",
+      "}"
+    ],
+    "en": [
+      "// software engineer · enterprise systems & integration",
+      "namespace CaglarCakmak;",
+      "",
+      "public sealed class Developer : ISoftwareEngineer",
+      "{",
+      "    string Role => \"Software Engineer\";",
+      "    string[] Stack => [\"C#\", \".NET\", \"SQL\", \"Angular\"];",
+      "    string[] Focus => [\"ERP\", \"CQRS\", \"integration\"];",
+      "",
+      "    public async Task ShipAsync(Feature feature)",
+      "    {",
+      "        await Build(feature);",
+      "        await Verify(feature); // evidence first, then \"done\"",
+      "        await Release(feature);",
+      "    }",
+      "}"
+    ]
+  },
+  "now": {
+    "tr": [
+      "Kamu ölçeğinde bir hibe ve destek yönetim sisteminin backend'i",
+      "Raporlama ve dışa aktarım hatları: XLSX, DOCX, PDF",
+      "Hangfire ile arka plan işleri, sorgu ve performans iyileştirme"
+    ],
+    "en": [
+      "Backend of a public-sector grant and support management system",
+      "Reporting and export pipelines: XLSX, DOCX, PDF",
+      "Background jobs with Hangfire, query and performance tuning"
+    ]
+  },
+  "work": [
+    {
+      "title": {
+        "tr": "Hibe Yönetim Sistemi · Backend",
+        "en": "Grant Management System · Backend"
+      },
+      "description": {
+        "tr": "Başvuru, değerlendirme, bütçe dağıtımı, sözleşme ve hakediş süreçlerini uçtan uca yöneten kurumsal API.",
+        "en": "Enterprise API covering applications, evaluation, budget allocation, contracts and progress payments end to end."
+      },
+      "tech": [
+        "C#",
+        ".NET 9",
+        "EF Core",
+        "SQL Server",
+        "Hangfire"
+      ]
+    }
+  ],
+  "excludeRepos": [
+    "caglar19"
+  ],
+  "toolchain": [
+    {
+      "tr": "Dil",
+      "en": "Languages",
+      "items": [
+        "C#",
+        "T-SQL",
+        "TypeScript",
+        "JavaScript"
+      ]
+    },
+    {
+      "tr": "Backend",
+      "en": "Backend",
+      "items": [
+        ".NET 9",
+        "ASP.NET Core",
+        "EF Core",
+        "Dapper",
+        "MediatR",
+        "ABP Framework",
+        "FluentValidation",
+        "Autofac",
+        "Hangfire",
+        "Quartz",
+        "OData"
+      ]
+    },
+    {
+      "tr": "Mimari",
+      "en": "Architecture",
+      "items": [
+        "Clean Architecture",
+        "DDD",
+        "CQRS",
+        "Microservices"
+      ]
+    },
+    {
+      "tr": "ERP",
+      "en": "ERP",
+      "items": [
+        "SAP Business One",
+        "IFS ERP"
+      ]
+    },
+    {
+      "tr": "Veri",
+      "en": "Data",
+      "items": [
+        "SQL Server",
+        "MySQL",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "tr": "Mesajlaşma",
+      "en": "Messaging",
+      "items": [
+        "RabbitMQ",
+        "gRPC",
+        "SOAP/WCF"
+      ]
+    },
+    {
+      "tr": "Frontend",
+      "en": "Frontend",
+      "items": [
+        "Angular",
+        "AngularJS"
+      ]
+    },
+    {
+      "tr": "Test",
+      "en": "Testing",
+      "items": [
+        "NUnit",
+        "Moq",
+        "FluentAssertions"
+      ]
+    },
+    {
+      "tr": "Araçlar",
+      "en": "Tooling",
+      "items": [
+        "Git",
+        "GitHub Actions",
+        "Jenkins",
+        "Jira",
+        "Serilog",
+        "Graylog",
+        "Swagger"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "from": {
+        "tr": "Eki 2025",
+        "en": "Oct 2025"
+      },
+      "to": {
+        "tr": "devam ediyor",
+        "en": "present"
+      },
+      "role": "Sr. Software Engineer",
+      "company": "Me Corporation",
+      "place": {
+        "tr": "İstanbul",
+        "en": "Istanbul"
+      },
+      "summary": {
+        "tr": "Bakanlık için geliştirilen Kırsal Kalkınma Hibe Yönetim Sistemi'nin (KKYP) backend'i: başvuru, çok aşamalı değerlendirme, bütçe dağıtım algoritması, sözleşme, hakediş ve ödeme; kamu servis entegrasyonları ve raporlama.",
+        "en": "Backend of the Rural Development Grant Management System (KKYP) built for the Ministry: applications, multi-stage evaluation, budget allocation algorithm, contracts and payments; public-service integrations and reporting."
+      },
+      "tech": [
+        ".NET 9",
+        "CQRS",
+        "MediatR",
+        "EF Core",
+        "SQL Server",
+        "Hangfire",
+        "Redis",
+        "SOAP/WCF"
+      ]
+    },
+    {
+      "from": {
+        "tr": "Ara 2024",
+        "en": "Dec 2024"
+      },
+      "to": {
+        "tr": "Eyl 2025",
+        "en": "Sep 2025"
+      },
+      "role": "Software Engineer",
+      "company": "Hitsoft",
+      "place": {
+        "tr": "İstanbul",
+        "en": "Istanbul"
+      },
+      "summary": {
+        "tr": "SAP Business One çözüm ortağında ABP Framework ile katmanlı (DDD) ve mikroservis projeleri; Shopify–SAP sipariş, fatura aktarımı ve banka ekstresi (HitEkstre) entegrasyonları.",
+        "en": "Layered (DDD) and microservice projects with ABP Framework at an SAP Business One partner; Shopify–SAP order, invoice transfer and bank statement (HitEkstre) integrations."
+      },
+      "tech": [
+        "SAP Business One",
+        "ABP Framework",
+        "DDD",
+        "RabbitMQ",
+        "gRPC",
+        "AngularJS"
+      ]
+    },
+    {
+      "from": {
+        "tr": "Ağu 2024",
+        "en": "Aug 2024"
+      },
+      "to": {
+        "tr": "Eki 2024",
+        "en": "Oct 2024"
+      },
+      "role": "Software and Database Engineer",
+      "company": "Tersan Tersanesi",
+      "place": {
+        "tr": "Yalova",
+        "en": "Yalova"
+      },
+      "summary": {
+        "tr": "ERP departmanında IFS ERP modüllerinin geliştirme ve entegrasyonları, PDKS veri entegrasyonu, Clean Architecture ile veritabanı modelleme.",
+        "en": "Development and integration of IFS ERP modules in the ERP department, time-attendance (PDKS) data integration, database modelling with Clean Architecture."
+      },
+      "tech": [
+        "IFS ERP",
+        "Clean Architecture",
+        ".NET",
+        "SQL"
+      ]
+    },
+    {
+      "from": {
+        "tr": "Mar 2022",
+        "en": "Mar 2022"
+      },
+      "to": {
+        "tr": "Mar 2024",
+        "en": "Mar 2024"
+      },
+      "role": "Software Engineer",
+      "company": "Forceget Supply Chain Logistics",
+      "place": {
+        "tr": "Uzaktan",
+        "en": "Remote"
+      },
+      "summary": {
+        "tr": "ABD merkezli lojistik şirketinde fatura, muhasebe ve depo sistemleri; AngularJS'ten Angular 17'ye taşıma ve mikroservis mimarisine geçiş.",
+        "en": "Invoicing, accounting and warehouse systems at a US-based logistics company; migration from AngularJS to Angular 17 and the move to microservices."
+      },
+      "tech": [
+        ".NET",
+        "Angular",
+        "MongoDB",
+        "MySQL",
+        "RabbitMQ",
+        "Dapper",
+        "OData"
+      ]
+    },
+    {
+      "from": {
+        "tr": "Eyl 2021",
+        "en": "Sep 2021"
+      },
+      "to": {
+        "tr": "Haz 2023",
+        "en": "Jun 2023"
+      },
+      "role": "Software Engineer",
+      "company": "Umuly Software Technologies",
+      "place": {
+        "tr": "Çorum",
+        "en": "Çorum"
+      },
+      "summary": {
+        "tr": "Meetlys web sitesinin uçtan uca geliştirilmesi, REST API tasarımı, Unity ile hyper casual oyunlar ve STM32 ile sensör yazılımları.",
+        "en": "End-to-end development of the Meetlys website, REST API design, hyper-casual games with Unity and sensor firmware on STM32."
+      },
+      "tech": [
+        "REST API",
+        "JWT",
+        "OAuth",
+        "Unity",
+        "STM32"
+      ]
+    },
+    {
+      "from": {
+        "tr": "Tem 2019",
+        "en": "Jul 2019"
+      },
+      "to": {
+        "tr": "Mar 2020",
+        "en": "Mar 2020"
+      },
+      "role": "Network Operations Center Engineer",
+      "company": "Grid Telekom",
+      "place": {
+        "tr": "İstanbul",
+        "en": "Istanbul"
+      },
+      "summary": {
+        "tr": "Veri merkezi ve ağ operasyonları: TCP/IP, DNS, Metro Ethernet ve VPN erişim hizmetlerinde sorun giderme.",
+        "en": "Data centre and network operations: troubleshooting TCP/IP, DNS, Metro Ethernet and VPN access services."
+      },
+      "tech": [
+        "TCP/IP",
+        "DNS",
+        "VPN"
+      ]
+    }
+  ],
+  "education": {
+    "tr": "Fırat Üniversitesi · Yazılım Mühendisliği · 2013 – 2019",
+    "en": "Fırat University · Software Engineering · 2013 – 2019"
+  }
+}

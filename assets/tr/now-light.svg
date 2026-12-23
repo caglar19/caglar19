@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="172" viewBox="0 0 900 172" fill="none">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono','Cascadia Code','JetBrains Mono',Menlo,Consolas,monospace}
+.pre{white-space:pre}
+.caret{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="899" height="171" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<path d="M0.5 34V12a11.5 11.5 0 0 1 11.5-11.5H888a11.5 11.5 0 0 1 11.5 11.5V34z" fill="#eaeef2"/>
+<line x1="0" y1="34" x2="900" y2="34" stroke="#d0d7de"/>
+<circle cx="18" cy="17" r="4.5" fill="#a0a9b4"/><circle cx="34" cy="17" r="4.5" fill="#a0a9b4"/><circle cx="50" cy="17" r="4.5" fill="#0a7f5a"/>
+<text x="70" y="21" class="mono" font-size="11.5" letter-spacing=".5" fill="#59636e">TERMINAL · now</text><text x="24" y="62" class="mono pre" xml:space="preserve" font-size="13"><tspan fill="#0a7f5a">❯</tspan><tspan fill="#1f2328"> git log --oneline </tspan><tspan fill="#9a6700">--focus</tspan></text>
+<text x="40" y="92" class="mono" font-size="12.5" fill="#9a6700">01</text><text x="70" y="92" class="sans" font-size="14" fill="#1f2328">Kamu ölçeğinde bir hibe ve destek yönetim sisteminin backend'i</text>
+<text x="40" y="122" class="mono" font-size="12.5" fill="#9a6700">02</text><text x="70" y="122" class="sans" font-size="14" fill="#1f2328">Raporlama ve dışa aktarım hatları: XLSX, DOCX, PDF</text>
+<text x="40" y="152" class="mono" font-size="12.5" fill="#9a6700">03</text><text x="70" y="152" class="sans" font-size="14" fill="#1f2328">Hangfire ile arka plan işleri, sorgu ve performans iyileştirme</text>
+
+</svg>

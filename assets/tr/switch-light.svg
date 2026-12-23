@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="34" viewBox="0 0 157 34" fill="none">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono','Cascadia Code','JetBrains Mono',Menlo,Consolas,monospace}
+.pre{white-space:pre}
+.caret{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="156" height="33" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="4" y="4" width="61.2" height="26" rx="6" fill="#0a7f5a" opacity=".16"/>
+<text x="34.6" y="21.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#0a7f5a">Türkçe</text>
+<text x="111.6" y="21.5" text-anchor="middle" class="mono" font-size="12" fill="#59636e">English →</text>
+</svg>
